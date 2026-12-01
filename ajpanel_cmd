@@ -180,7 +180,7 @@ rm -f /media/hdd/AJPanel_Back/ajpanel_menu_Haitham.xml && wget --no-check-certif
 ★★★ ajpanel menu Haitham ★★★
 wget --no-check-certificate -O /tmp/ajpanel_menu.sh "https://raw.githubusercontent.com/anow2008/ajpanel_cmd/refs/heads/main/file/ajpanel_menu.sh" && chmod +x /tmp/ajpanel_menu.sh && /tmp/ajpanel_menu.sh && rm -f /tmp/ajpanel_menu.sh
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
-————●●★::| ( Downloads images   ) |::★●●————
+————●●★::| ( Downloads images ) |::★●●————
 ★★★ OpenPLi 9.2 ★★★
 wget -P /media/hdd/ "https://downloads.openpli.org/builds/vuzero4k/openpli-9.2-release-vuzero4k-20261129_usb.zip"
 ★★★ openatv-8.0.1 ★★★
