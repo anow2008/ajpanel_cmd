@@ -1,6 +1,6 @@
 #!/bin/sh
 # ==============================================================================
-# SCRIPT : Download/Install ajpanel_menu_Haitham.xml to Multiple Paths
+# SCRIPT : Download ajpanel_menu_Haitham.xml & Save as ajpanel_menu.xml
 # ==============================================================================
 
 BACKUP_DIR=$(sed -n 's/^config\.plugins\.AJPanel\.backupPath=//p' /etc/enigma2/settings 2>/dev/null | head -n 1)
@@ -28,20 +28,21 @@ for D in "$EXTRA_DIR_1" "$EXTRA_DIR_2"; do
 	fi
 done
 
-FNAME="ajpanel_menu_Haitham.xml"
-URL="https://gitlab.com/hmeng80/AjPanel/-/raw/main/ajpanel_menu_Haitham.xml?ref_type=heads"
-TARGET="${BACKUP_DIR}${FNAME}"
+SRC_FNAME="ajpanel_menu_Haitham.xml"
+DEST_FNAME="ajpanel_menu.xml"
+URL="https://gitlab.com/hmeng80/AjPanel/-/raw/main/${SRC_FNAME}?ref_type=heads"
+TARGET="${BACKUP_DIR}${DEST_FNAME}"
 TMP_FILE="${TARGET}.tmp.$$"
 
 echo "--------------------------------------------------"
-echo ">>>>>  Downloading $FNAME  <<<<<"
+echo ">>>>>  Downloading $SRC_FNAME as $DEST_FNAME  <<<<<"
 
 if wget -q --no-check-certificate -O "$TMP_FILE" "$URL" && [ -s "$TMP_FILE" ]; then
 	mv -f "$TMP_FILE" "$TARGET"
 	echo "Saved to $TARGET"
 
 	for D in "$EXTRA_DIR_1" "$EXTRA_DIR_2"; do
-		DEST="${D}${FNAME}"
+		DEST="${D}${DEST_FNAME}"
 		if cp -f "$TARGET" "$DEST" 2>/dev/null && [ -s "$DEST" ]; then
 			echo "Copied to $DEST"
 		else
@@ -51,6 +52,6 @@ if wget -q --no-check-certificate -O "$TMP_FILE" "$URL" && [ -s "$TMP_FILE" ]; t
 	done
 else
 	rm -f "$TMP_FILE"
-	echo "Failed to download $FNAME" >&2
+	echo "Failed to download $SRC_FNAME" >&2
 	exit 1
 fi
