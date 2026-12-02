@@ -149,6 +149,8 @@ wget -q --no-check-certificate https://raw.githubusercontent.com/popking159/skin
 ————●●★::| ( fix ) |::★●●————
 ★★★ FFmpeg ★★★
 opkg remove ffmpeg --force-depends && opkg update && opkg install ffmpeg
+★★★ network fix ★★★
+printf '#!/bin/sh\nsleep 10\n/etc/init.d/networking restart\n' > /etc/init.d/fixnet.sh && chmod 755 /etc/init.d/fixnet.sh && update-rc.d fixnet.sh defaults 99
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●● 
 ————●●★::| ( remove ) |::★●●————
 ★★★ remove all cam  ★★★
