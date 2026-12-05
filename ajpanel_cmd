@@ -186,9 +186,9 @@ wget --no-check-certificate -O /tmp/ajpanel_menu.sh "https://raw.githubuserconte
 ★★★ OpenPLi 9.2 ★★★
 wget -P /media/hdd/ "https://downloads.openpli.org/builds/vuzero4k/openpli-9.2-release-vuzero4k-20261129_usb.zip"
 ★★★ openatv-8.0.1 ★★★
-wget -P /media/hdd/ "https://images.mynonpublic.com/openatv/8.0/vuzero4k/openatv-8.0.1-vuzero4k-20261201_usb.zip"
+wget -P /media/hdd/ "https://images.mynonpublic.com/openatv/8.0/vuzero4k/openatv-8.0.1-vuzero4k-20261205_usb.zip"
 ★★★ openatv-8.1.0~beta ★★★
-wget -P /media/hdd/ "https://images.mynonpublic.com/openatv/8.1/vuzero4k/openatv-8.1.0~beta-vuzero4k-20261201_usb.zip"
+wget -P /media/hdd/ "https://images.mynonpublic.com/openatv/8.1/vuzero4k/openatv-8.1.0~beta-vuzero4k-20261205_usb.zip"
 ★★★ openspa-8.7.003 ★★★
 wget -P /media/hdd/ "https://openspa.webhop.info/Descarga%20de%20Im%C3%A1genes/Vuplus/vuzero4k/openspa-8.7.003-vuzero4k-20261107_usb.zip"
 ★★★ openvix-6.9.007 ★★★
