@@ -54,7 +54,7 @@ wget https://raw.githubusercontent.com/anow2008/cam-emu/main/oscam/installer.sh 
 ★★★ Oscam--levi45_12077-803 ★★★
 wget -q --no-check-certificate https://raw.githubusercontent.com/anow2008/cam-emu/main/oscam/levi45.sh -O - | /bin/sh
 ★★★ Ncam ★★★
-wget https://raw.githubusercontent.com/biko-73/Ncam_EMU/main/installer.sh -O - | /bin/sh
+wget -q --no-check-certificate https://raw.githubusercontent.com/anow2008/cam-emu/main/Ncam/installer.sh -O - | /bin/sh
 ★★★ config  ★★★ 
 wget -qO- https://raw.githubusercontent.com/anow2008/conf/main/install/install.sh | sh
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
