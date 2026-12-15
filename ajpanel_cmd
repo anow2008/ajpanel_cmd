@@ -43,6 +43,8 @@ wget --no-check-certificate -O /tmp/22channels.tar.gz https://raw.githubusercont
 wget --no-check-certificate -L -O /tmp/picons.tar.xz "https://openpicons.com/?file=full-motor-utf8snp/hardlink/utf8snp-full.220x132-220x132.light.on.transparent_2026-12-06--01-19-49.hardlink.tar.xz" && mkdir -p /media/hdd/picon && tar -xJf /tmp/picons.tar.xz -C /media/hdd/picon/ --strip-components=1 && rm /tmp/picons.tar.xz
 ★★★ picons eliesat ★★★
 wget -qO- "https://gitlab.com/eliesat/picons/-/raw/main/archive.sh" | sh
+★★★ picons new ★★★
+wget --no-check-certificate -L -O /tmp/picon.tar.xz "https://github.com/anow2008/picon-picon/releases/download/latest/utf8snp-mybox.220x132-190x102.light.on.transparent_mybox-2026-12-15--15-57-12.hardlink.tar.xz" && mkdir -p /tmp/picon_extract && tar -xf /tmp/picon.tar.xz -C /tmp/picon_extract && mkdir -p /media/hdd/picon && find /tmp/picon_extract -type f -name "*.png" -exec sh -c 'rm -f "/media/hdd/picon/$(basename "$1")" && cp -f "$1" "/media/hdd/picon/"' _ {} \; && rm -rf /tmp/picon.tar.xz /tmp/picon_extract && ls -la /media/hdd/picon | head -n 20
 ★★★ picons anow ★★★
 wget --no-check-certificate -L -O /tmp/picon.tar.gz "https://github.com/anow2008/picon-picon/archive/refs/heads/main.tar.gz" && mkdir -p /tmp/picon_extract && tar -xzf /tmp/picon.tar.gz -C /tmp/picon_extract && mkdir -p /media/hdd/picon && for f in /tmp/picon_extract/*/picon/*; do [ -f "$f" ] && rm -f "/media/hdd/picon/$(basename "$f")"; done && cp -rf /tmp/picon_extract/*/picon/* /media/hdd/picon/ && rm -rf /tmp/picon.tar.gz /tmp/picon_extract
 ★★★ picons KhaledAli ★★★
