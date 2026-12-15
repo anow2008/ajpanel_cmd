@@ -151,6 +151,8 @@ opkg remove ffmpeg --force-depends && opkg update && opkg install ffmpeg
 printf '#!/bin/sh\nsleep 10\n/etc/init.d/networking restart\n' > /etc/init.d/fixnet.sh && chmod 755 /etc/init.d/fixnet.sh && update-rc.d fixnet.sh defaults 99
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●● 
 ————●●★::| ( remove ) |::★●●————
+★★★ remove oscam  ★★★
+opkg remove --force-depends enigma2-plugin-softcams-oscam-emu-pcsc-levi45
 ★★★ remove all cam  ★★★
 opkg remove --force-depends *oscam* *ncam* && rm -rf /etc/init.d/softcam.* /usr/bin/oscam* /usr/bin/ncam* /etc/tuxbox/config/oscam* /etc/tuxbox/config/ncam* /etc/issue.softcam && init 4 && init 3
 ★★★ remove-config-file ★★★ 
