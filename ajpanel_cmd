@@ -51,6 +51,8 @@ wget --no-check-certificate -L -O /tmp/picon.tar.gz "https://github.com/KhaledAl
 ————●●★::| ( Softcams ) |::★●●————
 ★★★ Oscam-11.726-by-lenuxsat ★★★
 wget https://raw.githubusercontent.com/anow2008/cam-emu/main/oscam/installer.sh -O - | /bin/sh
+★★★ Oscam--levi45_12077-803 ★★★
+wget -q --no-check-certificate https://raw.githubusercontent.com/anow2008/cam-emu/main/oscam/levi45.sh -O - | /bin/sh
 ★★★ Ncam ★★★
 wget https://raw.githubusercontent.com/biko-73/Ncam_EMU/main/installer.sh -O - | /bin/sh
 ★★★ config  ★★★ 
