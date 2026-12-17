@@ -83,9 +83,7 @@ opkg update && opkg install enigma2-plugin-extensions-epgimport
 opkg update && opkg install enigma2-plugin-extensions-cacheflush
 ★★★ ArabicSavior ★★★  
 wget https://raw.githubusercontent.com/fairbird/ArabicSavior/main/installer.sh -O - | /bin/sh
-★★★ OAWeather ★★★  
-opkg update; opkg install enigma2-tools-weatherinfo && cd /tmp && wget -O oaweather.tar.gz https://github.com/oe-alliance/OAWeather/archive/refs/heads/main.tar.gz && tar -xzf oaweather.tar.gz && cp -r OAWeather-main/src/. /usr/lib/enigma2/python/ && rm -rf OAWeather-main oaweather.tar.gz && killall -9 enigma2
-★★★ OAWeather feed ★★★ 
+★★★ OAWeather ★★★ 
 opkg update && opkg install enigma2-plugin-extensions-oaweather && killall -9 enigma2
 ★★★ The Weather ★★★
 wget https://raw.githubusercontent.com/biko-73/TheWeather/main/installer.sh -O - | /bin/sh
