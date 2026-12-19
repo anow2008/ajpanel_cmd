@@ -40,7 +40,7 @@ wget --no-check-certificate -O /tmp/22channels.tar.gz https://raw.githubusercont
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
 ————●●★::| ( picons ) |::★●●————
 ★★★ openpicons ★★★
-wget --no-check-certificate -L -O /tmp/picons.tar.xz "https://openpicons.com/?file=full-motor-utf8snp/hardlink/utf8snp-full.220x132-220x132.light.on.transparent_2026-12-18--00-09-51.hardlink.tar.xz" && mkdir -p /media/hdd/picon && tar -xJf /tmp/picons.tar.xz -C /media/hdd/picon/ --strip-components=1 && rm /tmp/picons.tar.xz
+wget --no-check-certificate -L -O /tmp/picons.tar.xz "https://openpicons.com/?dir=full-motor-utf8snp/hardlink" && mkdir -p /media/hdd/picon && tar -xJf /tmp/picons.tar.xz -C /media/hdd/picon/ --strip-components=1 && rm /tmp/picons.tar.xz
 ★★★ picons eliesat ★★★
 wget -qO- "https://gitlab.com/eliesat/picons/-/raw/main/archive.sh" | sh
 ★★★ picons utf8snp ★★★
@@ -115,8 +115,8 @@ wget -qO- https://raw.githubusercontent.com/anow2008/EPGTranslator/main/install.
 wget -qO - https://raw.githubusercontent.com/popking159/SubsSupportPro/refs/heads/main/myinstaller.sh | /bin/sh
 ★★★ AISubtitles ★★★
 wget https://github.com/milanello13/aisubtitles/releases/download/v2.0/enigma2-plugin-extensions-aisubtitles_v2.0_all.ipk
-★★★ Mytranslator 1.84 ★★★
-wget --no-check-certificate -O /tmp/enigma2-plugin-extensions-mytranslator_1.84.ipk "https://github.com/ismailelkhooly/Ismail-/releases/download/v1.84/enigma2-plugin-extensions-mytranslator_1.84.ipk" && opkg install --force-reinstall /tmp/enigma2-plugin-extensions-mytranslator_1.84.ipk
+★★★ Mytranslator 1.85 ★★★
+wget --no-check-certificate -O /tmp/enigma2-plugin-extensions-mytranslator_1.85.ipk "https://github.com/ismailelkhooly/Ismail-/releases/download/v1.85/enigma2-plugin-extensions-mytranslator_1.85.ipk" && opkg install --force-reinstall /tmp/enigma2-plugin-extensions-mytranslator_1.85.ipk
 ★★★ subssupport-1.5.8-r9 ★★★
 wget "https://gitlab.com/eliesat/extensions/-/raw/main/subssupport/subssupport-1.5.8-r9.sh" -O - | /bin/sh
 ★★★ Subssupport-mnasr 1.8.0.r8  ★★★
