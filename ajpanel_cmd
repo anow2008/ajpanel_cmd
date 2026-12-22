@@ -40,7 +40,7 @@ wget --no-check-certificate -O /tmp/22channels.tar.gz https://raw.githubusercont
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
 ————●●★::| ( picons ) |::★●●————
 ★★★ openpicons ★★★
-wget --no-check-certificate -L -O /tmp/picons.tar.xz "https://openpicons.com/?file=full-motor-utf8snp/hardlink/utf8snp-full.220x132-220x132.light.on.transparent_2026-12-20--02-53-46.hardlink.tar.xz" && mkdir -p /media/hdd/picon && tar -xJf /tmp/picons.tar.xz -C /media/hdd/picon/ --strip-components=1 && rm /tmp/picons.tar.xz
+wget --no-check-certificate -L -O /tmp/picons.tar.xz "https://openpicons.com/?file=full-motor-utf8snp/hardlink/utf8snp-full.220x132-220x132.light.on.transparent_2026-12-21--23-42-15.hardlink.tar.xz" && mkdir -p /media/hdd/picon && tar -xJf /tmp/picons.tar.xz -C /media/hdd/picon/ --strip-components=1 && rm /tmp/picons.tar.xz
 ★★★ picons eliesat ★★★
 wget -qO- "https://gitlab.com/eliesat/picons/-/raw/main/archive.sh" | sh
 ★★★ picons anow ★★★
@@ -51,7 +51,7 @@ wget --no-check-certificate -L -O /tmp/picon.tar.gz "https://github.com/KhaledAl
 ————●●★::| ( Softcams ) |::★●●————
 ★★★ Oscam-11.726-by-lenuxsat ★★★
 wget https://raw.githubusercontent.com/anow2008/cam-emu/main/oscam/installer.sh -O - | /bin/sh
-★★★ Oscam-levi45_12081-803 ★★★
+★★★ Oscam-levi45_12082-803 ★★★
 wget -q --no-check-certificate https://raw.githubusercontent.com/anow2008/cam-emu/main/oscam/levi45.sh -O - | /bin/sh
 ★★★ Ncam ★★★
 wget -q --no-check-certificate https://raw.githubusercontent.com/anow2008/cam-emu/main/Ncam/installer.sh -O - | /bin/sh
