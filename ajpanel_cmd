@@ -105,6 +105,8 @@ wget --no-check-certificate -O - https://raw.githubusercontent.com/Ahmadarjan1/I
 wget "https://gitlab.com/eliesat/extensions/-/raw/main/ip2sat/ip2sat.sh" -O - | /bin/sh
 ★★★ ServerColor  ★★★
 wget -q "--no-check-certificate" https://raw.githubusercontent.com/islam-2412/ServerColoring/refs/heads/main/fury/installer.sh -O - | /bin/sh
+★★★ TimeFix ★★★ 
+wget -qO- https://raw.githubusercontent.com/anow2008/time-fix/main/install.sh | sh
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
 ————●●★::| ( Subtitles Plugins ) |::★●●————
 ★★★ EPGTranslator ★★★
