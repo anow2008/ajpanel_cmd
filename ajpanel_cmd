@@ -187,6 +187,8 @@ wget -qO- "https://raw.githubusercontent.com/anow2008/clean/main/clean.sh" | sh
 rm -f /media/hdd/ajpanel_cmd /media/hdd/Ajpanel_Eliesatpanel/ajpanel_cmd /media/hdd/AJPanel_Back/ajpanel_cmd && wget --no-check-certificate "https://raw.githubusercontent.com/anow2008/ajpanel_cmd/refs/heads/main/ajpanel_cmd" -P /media/hdd/ && cp /media/hdd/ajpanel_cmd /media/hdd/Ajpanel_Eliesatpanel/ && cp /media/hdd/ajpanel_cmd /media/hdd/AJPanel_Back/
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
 ————●●★::| ( Downloads images ) |::★●●————
+★★★ hdsatelit 0.8.2  ★★★
+wget -P /media/hdd/ "https://stb.hdsatelit.com/descarcari/vu-zero4k/hdsatelit-0.8.2-vuzero4k-20261223.zip"
 ★★★ OpenPLi 10.0 ★★★
 wget -P /media/hdd/ "https://downloads.openpli.org/builds/vuzero4k/openpli-10.0-release-vuzero4k-20261220_usb.zip"
 ★★★ openatv-8.0.1 ★★★
