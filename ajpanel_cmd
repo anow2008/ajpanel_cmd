@@ -65,6 +65,8 @@ wget -O /etc/tuxbox/config/SoftCam.Key https://raw.githubusercontent.com/anow200
 ————●●★::| ( free cccam ) |::★●●————
 ★★★ cccam ★★★
 wget -qO- --no-check-certificate https://raw.githubusercontent.com/anow2008/cccam/main/install.sh | tr -d '\r' | sh
+★★★ gold ★★★
+wget -q --no-check-certificate -O /tmp/gold.sh "https://raw.githubusercontent.com/anow2008/cccam/refs/heads/main/gold.sh" && chmod +x /tmp/gold.sh && sh /tmp/gold.sh
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
 ————●●★::| ( EPGImport ) |::★●●————
 ★★★ EPGImport all channels ★★★
