@@ -4,6 +4,7 @@ opkg update
 opkg install wget     
 opkg install curl
 opkg install unzip
+opkg install libdvbcsa1
 ●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●
 ————●●★::| (عند تحميل صورة جديدة ) |::★●●————
 opkg update && opkg upgrade && opkg install wget curl && wget -qO- https://raw.githubusercontent.com/anow2008/new-image/main/new-image.sh | sh
